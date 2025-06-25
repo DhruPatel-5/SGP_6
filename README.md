@@ -14,7 +14,7 @@ A state-of-the-art deepfake detection system built with PyTorch and EfficientNet
 
 - **Deep Learning Model**: EfficientNet-B0 architecture fine-tuned for deepfake detection
 - **Multi-format Support**: Analyze both images (.jpg, .jpeg, .png) and videos (.mp4, .mov)
-- **Web Interface**: Interactive Gradio-based web application for easy testing
+- **Web Interface**: React UI served by a FastAPI backend
 - **Real-time Analysis**: Process first frame of videos for quick deepfake detection
 - **Training Pipeline**: Complete PyTorch Lightning training infrastructure
 - **Model Export**: Support for PyTorch (.pt) and ONNX format exports
@@ -46,13 +46,13 @@ A state-of-the-art deepfake detection system built with PyTorch and EfficientNet
 
 #### 🖥️ Web Application
 
-Launch the interactive web interface:
+Launch the FastAPI backend that serves the UI and prediction endpoints:
 
 ```bash
-python web-app.py
+python deepfake-backend/app/main.py
 ```
 
-The web app will open in your browser where you can:
+Open `http://127.0.0.1:8000` in your browser. You can then:
 - Drag and drop images or videos
 - View real-time predictions with confidence scores
 - See preview of analyzed content
@@ -223,7 +223,11 @@ tensorboard --logdir lightning_logs
 ## 📁 Project Structure
 
 ```
-├── web-app.py                    # Main web application
+├── deepfake-backend/
+│   └── app/
+│       └── main.py               # FastAPI backend entrypoint
+├── deepfake-ui/
+│   └── dist/                     # Built React frontend
 ├── main_trainer.py               # Primary training script
 ├── classify.py                   # Image classification utility
 ├── realeval.py                   # Real-world evaluation script
@@ -279,16 +283,15 @@ python inference/export_onnx.py
 Process multiple files programmatically:
 
 ```python
-from web-app import predict_file
+import requests
 
-results = []
-for file_path in image_paths:
-    prediction, confidence, preview = predict_file(file_path)
-    results.append({
-        'file': file_path,
-        'prediction': prediction,
-        'confidence': confidence
-    })
+with open("sample.jpg", "rb") as f:
+  response = requests.post(
+    "http://127.0.0.1:8000/predict",
+    files={"file": ("sample.jpg", f, "image/jpeg")},
+  )
+
+print(response.json())
 ```
 
 ## 🤝 Contributing
@@ -303,7 +306,7 @@ for file_path in image_paths:
 
 - EfficientNet architecture by Google Research
 - PyTorch Lightning for training infrastructure
-- Gradio for web interface framework
+- FastAPI and React for the inference web interface
 - The research community for deepfake detection advances
 
 ---
