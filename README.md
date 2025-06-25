@@ -223,11 +223,15 @@ tensorboard --logdir lightning_logs
 ## 📁 Project Structure
 
 ```
+<<<<<<< HEAD
 ├── deepfake-backend/
 │   └── app/
 │       └── main.py               # FastAPI backend entrypoint
 ├── deepfake-ui/
 │   └── dist/                     # Built React frontend
+=======
+├── web-app.py                    # Main web application
+>>>>>>> 170f0de (Initial project push)
 ├── main_trainer.py               # Primary training script
 ├── classify.py                   # Image classification utility
 ├── realeval.py                   # Real-world evaluation script
@@ -283,6 +287,7 @@ python inference/export_onnx.py
 Process multiple files programmatically:
 
 ```python
+<<<<<<< HEAD
 import requests
 
 with open("sample.jpg", "rb") as f:
@@ -292,6 +297,18 @@ with open("sample.jpg", "rb") as f:
   )
 
 print(response.json())
+=======
+from web-app import predict_file
+
+results = []
+for file_path in image_paths:
+    prediction, confidence, preview = predict_file(file_path)
+    results.append({
+        'file': file_path,
+        'prediction': prediction,
+        'confidence': confidence
+    })
+>>>>>>> 170f0de (Initial project push)
 ```
 
 ## 🤝 Contributing
@@ -306,15 +323,22 @@ print(response.json())
 
 - EfficientNet architecture by Google Research
 - PyTorch Lightning for training infrastructure
+<<<<<<< HEAD
 - FastAPI and React for the inference web interface
+=======
+- Gradio for web interface framework
+>>>>>>> 170f0de (Initial project push)
 - The research community for deepfake detection advances
 
 ---
 
+<<<<<<< HEAD
 ## 📄 License
 
 This project is licensed under the **MIT License**.
 
 ---
 
+=======
+>>>>>>> 170f0de (Initial project push)
 ⭐ **Star this repository if you found it helpful!**
