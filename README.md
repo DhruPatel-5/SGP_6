@@ -333,12 +333,18 @@ for file_path in image_paths:
 ---
 
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> f5af3b8 (Update README.md)
 ## 📄 License
 
 This project is licensed under the **MIT License**.
 
 ---
 
+<<<<<<< HEAD
 =======
 >>>>>>> 170f0de (Initial project push)
+=======
+>>>>>>> f5af3b8 (Update README.md)
 ⭐ **Star this repository if you found it helpful!**
