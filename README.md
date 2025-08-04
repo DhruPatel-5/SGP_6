@@ -6,7 +6,11 @@ A state-of-the-art deepfake detection system built with PyTorch and EfficientNet
 
 - 👨‍💻 [T RAHUL SINGH](https://github.com/TRahulsingh)
 - 🧑‍💻 [Mallikarjun Macherla](https://github.com/Mallikarjun-Macherla)
+<<<<<<< HEAD
 - 🧑‍💻 [Sainath](https://github.com/sainathch45/)
+=======
+- 🧑‍💻 [Prakash Madasu](https://github.com/sainathch45/)
+>>>>>>> 4c21a7a (Updated README)
 
 ---
 
