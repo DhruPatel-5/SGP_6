@@ -1,20 +1,16 @@
-# 🧠 Deepfake Detection System
+﻿# ðŸ§  Deepfake Detection System
 
 A state-of-the-art deepfake detection system built with PyTorch and EfficientNet-B0, featuring a user-friendly web interface for real-time image and video analysis.
 
-## ⚙️ Created By
+## âš™ï¸ Created By
 
-- 👨‍💻 [T RAHUL SINGH](https://github.com/TRahulsingh)
-- 🧑‍💻 [Mallikarjun Macherla](https://github.com/Mallikarjun-Macherla)
-<<<<<<< HEAD
-- 🧑‍💻 [Sainath](https://github.com/sainathch45/)
-=======
-- 🧑‍💻 [Prakash Madasu](https://github.com/sainathch45/)
->>>>>>> 4c21a7a (Updated README)
+- ðŸ‘¨â€ðŸ’» [T RAHUL SINGH](https://github.com/TRahulsingh)
+- ðŸ§‘â€ðŸ’» [Mallikarjun Macherla](https://github.com/Mallikarjun-Macherla)
+- ðŸ§‘â€ðŸ’» [Prakash Madasu](https://github.com/sainathch45/)
 
 ---
 
-## 🌟 Features
+## ðŸŒŸ Features
 
 - **Deep Learning Model**: EfficientNet-B0 architecture fine-tuned for deepfake detection
 - **Multi-format Support**: Analyze both images (.jpg, .jpeg, .png) and videos (.mp4, .mov)
@@ -23,7 +19,7 @@ A state-of-the-art deepfake detection system built with PyTorch and EfficientNet
 - **Training Pipeline**: Complete PyTorch Lightning training infrastructure
 - **Model Export**: Support for PyTorch (.pt) and ONNX format exports
 
-## 🚀 Quick Start
+## ðŸš€ Quick Start
 
 ### Prerequisites
 
@@ -48,7 +44,7 @@ A state-of-the-art deepfake detection system built with PyTorch and EfficientNet
 
 ### Usage
 
-#### 🖥️ Web Application
+#### ðŸ–¥ï¸ Web Application
 
 Launch the FastAPI backend that serves the UI and prediction endpoints:
 
@@ -61,7 +57,7 @@ Open `http://127.0.0.1:8000` in your browser. You can then:
 - View real-time predictions with confidence scores
 - See preview of analyzed content
 
-#### 🔍 Command Line Classification
+#### ðŸ” Command Line Classification
 
 Classify individual images:
 
@@ -69,7 +65,7 @@ Classify individual images:
 python classify.py --image path/to/your/image.jpg
 ```
 
-#### 🎥 Video Analysis
+#### ðŸŽ¥ Video Analysis
 
 Process videos frame by frame:
 
@@ -77,11 +73,11 @@ Process videos frame by frame:
 python inference/video_inference.py --video path/to/your/video.mp4
 ```
 
-## 📂 Supported Datasets
+## ðŸ“‚ Supported Datasets
 
 This deepfake detection system supports various popular deepfake datasets. Below are the recommended datasets for training and evaluation:
 
-### 🎬 Video-based Datasets
+### ðŸŽ¬ Video-based Datasets
 
 #### **FaceForensics++**
 - **Description**: One of the most comprehensive deepfake datasets with 4 manipulation methods
@@ -112,7 +108,7 @@ This deepfake detection system supports various popular deepfake datasets. Below
 - **Download**: [FaceForensics++ repository](https://github.com/ondyari/FaceForensics)
 - **Usage**: Additional training data for model robustness
 
-### 🖼️ Image-based Datasets
+### ðŸ–¼ï¸ Image-based Datasets
 
 #### **140k Real and Fake Faces**
 - **Description**: Large collection of real and AI-generated face images
@@ -124,11 +120,11 @@ This deepfake detection system supports various popular deepfake datasets. Below
 #### **CelebA-HQ**
 - **Description**: High-quality celebrity face dataset
 - **Size**: 30,000 high-resolution images
-- **Quality**: 1024×1024 resolution
+- **Quality**: 1024Ã—1024 resolution
 - **Download**: [GitHub Repository](https://github.com/tkarras/progressive_growing_of_gans)
 - **Usage**: Real face examples for training
 
-### 🔧 Dataset Preparation
+### ðŸ”§ Dataset Preparation
 
 #### Option 1: Download Pre-processed Datasets
 1. Download your chosen dataset from the links above
@@ -149,37 +145,37 @@ python tools/split_train_val.py --input_dir data --train_ratio 0.8
 python tools/split_dataset.py --input_dir your_dataset --output_dir data
 ```
 
-### 📋 Dataset Recommendations
+### ðŸ“‹ Dataset Recommendations
 
 - **For Beginners**: Start with **140k Real and Fake Faces** (image-based, easy to work with)
 - **For Research**: Use **FaceForensics++** (comprehensive, multiple manipulation types)
 - **For Production**: Combine **DFDC** + **Celeb-DF** (large scale, diverse)
 - **For High-Quality Testing**: Use **Celeb-DF v2** (challenging, high-quality deepfakes)
 
-### ⚠️ Dataset Usage Notes
+### âš ï¸ Dataset Usage Notes
 
 - **Ethical Use**: These datasets are for research purposes only
 - **Legal Compliance**: Ensure compliance with dataset licenses and terms of use
 - **Privacy**: Respect privacy rights of individuals in the datasets
 - **Citation**: Properly cite the original dataset papers when publishing research
 
-## 🏋️ Training
+## ðŸ‹ï¸ Training
 
 ### Dataset Structure
 
 Organize your training data in the `data` folder as follows:
 ```
 data/
-├── train/
-│   ├── real/
-│   │   ├── image1.jpg
-│   │   └── image2.jpg
-│   └── fake/
-│       ├── fake1.jpg
-│       └── fake2.jpg
-└── validation/
-    ├── real/
-    └── fake/
+â”œâ”€â”€ train/
+â”‚   â”œâ”€â”€ real/
+â”‚   â”‚   â”œâ”€â”€ image1.jpg
+â”‚   â”‚   â””â”€â”€ image2.jpg
+â”‚   â””â”€â”€ fake/
+â”‚       â”œâ”€â”€ fake1.jpg
+â”‚       â””â”€â”€ fake2.jpg
+â””â”€â”€ validation/
+    â”œâ”€â”€ real/
+    â””â”€â”€ fake/
 ```
 
 ### Configuration
@@ -224,59 +220,55 @@ View training progress with TensorBoard:
 tensorboard --logdir lightning_logs
 ```
 
-## 📁 Project Structure
+## ðŸ“ Project Structure
 
 ```
-<<<<<<< HEAD
-├── deepfake-backend/
-│   └── app/
-│       └── main.py               # FastAPI backend entrypoint
-├── deepfake-ui/
-│   └── dist/                     # Built React frontend
-=======
-├── web-app.py                    # Main web application
->>>>>>> 170f0de (Initial project push)
-├── main_trainer.py               # Primary training script
-├── classify.py                   # Image classification utility
-├── realeval.py                   # Real-world evaluation script
-├── config.yaml                   # Training configuration
-├── requirements.txt              # Python dependencies
-├── README.md                     # Project documentation
-├── LICENSE                       # MIT License
-├── .gitignore                    # Git ignore rules
-├── data/                         # Dataset storage (not tracked by git)
-│   ├── train/                    # Training data
-│   └── validation/               # Validation data
-├── datasets/
-│   └── hybrid_loader.py          # Custom dataset loader
-├── lightning_modules/
-│   └── detector.py               # PyTorch Lightning module
-├── models/
-│   └── best_model-v3.pt          # Trained model weights
-├── tools/                        # Dataset preparation utilities
-│   ├── split_dataset.py
-│   ├── split_train_val.py
-│   └── split_video_dataset.py
-└── inference/
-    ├── export_onnx.py            # ONNX export
-    └── video_inference.py        # Video processing
+â”œâ”€â”€ deepfake-backend/
+â”‚   â””â”€â”€ app/
+â”‚       â””â”€â”€ main.py               # FastAPI backend entrypoint
+â”œâ”€â”€ deepfake-ui/
+â”‚   â””â”€â”€ dist/                     # Built React frontend
+â”œâ”€â”€ main_trainer.py               # Primary training script
+â”œâ”€â”€ classify.py                   # Image classification utility
+â”œâ”€â”€ realeval.py                   # Real-world evaluation script
+â”œâ”€â”€ config.yaml                   # Training configuration
+â”œâ”€â”€ requirements.txt              # Python dependencies
+â”œâ”€â”€ README.md                     # Project documentation
+â”œâ”€â”€ LICENSE                       # MIT License
+â”œâ”€â”€ .gitignore                    # Git ignore rules
+â”œâ”€â”€ data/                         # Dataset storage (not tracked by git)
+â”‚   â”œâ”€â”€ train/                    # Training data
+â”‚   â””â”€â”€ validation/               # Validation data
+â”œâ”€â”€ datasets/
+â”‚   â””â”€â”€ hybrid_loader.py          # Custom dataset loader
+â”œâ”€â”€ lightning_modules/
+â”‚   â””â”€â”€ detector.py               # PyTorch Lightning module
+â”œâ”€â”€ models/
+â”‚   â””â”€â”€ best_model-v3.pt          # Trained model weights
+â”œâ”€â”€ tools/                        # Dataset preparation utilities
+â”‚   â”œâ”€â”€ split_dataset.py
+â”‚   â”œâ”€â”€ split_train_val.py
+â”‚   â””â”€â”€ split_video_dataset.py
+â””â”€â”€ inference/
+    â”œâ”€â”€ export_onnx.py            # ONNX export
+    â””â”€â”€ video_inference.py        # Video processing
 ```
 
-## 🛠️ Model Architecture
+## ðŸ› ï¸ Model Architecture
 
 - **Backbone**: EfficientNet-B0 (pre-trained on ImageNet)
 - **Classifier**: Custom 2-class classifier with dropout (0.4)
 - **Input Size**: 224x224 RGB images
 - **Output**: Binary classification (Real/Fake) with confidence scores
 
-## 📊 Performance
+## ðŸ“Š Performance
 
 The model achieves:
 - High accuracy on diverse deepfake datasets
 - Real-time inference capabilities
 - Robust performance on compressed/low-quality media
 
-## 🔧 Advanced Usage
+## ðŸ”§ Advanced Usage
 
 ### Export to ONNX
 
@@ -291,31 +283,18 @@ python inference/export_onnx.py
 Process multiple files programmatically:
 
 ```python
-<<<<<<< HEAD
 import requests
 
 with open("sample.jpg", "rb") as f:
-  response = requests.post(
-    "http://127.0.0.1:8000/predict",
-    files={"file": ("sample.jpg", f, "image/jpeg")},
-  )
+    response = requests.post(
+        "http://127.0.0.1:8000/predict",
+        files={"file": ("sample.jpg", f, "image/jpeg")},
+    )
 
 print(response.json())
-=======
-from web-app import predict_file
-
-results = []
-for file_path in image_paths:
-    prediction, confidence, preview = predict_file(file_path)
-    results.append({
-        'file': file_path,
-        'prediction': prediction,
-        'confidence': confidence
-    })
->>>>>>> 170f0de (Initial project push)
 ```
 
-## 🤝 Contributing
+## ðŸ¤ Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -323,32 +302,19 @@ for file_path in image_paths:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 🙏 Acknowledgments
+## ðŸ™ Acknowledgments
 
 - EfficientNet architecture by Google Research
 - PyTorch Lightning for training infrastructure
-<<<<<<< HEAD
 - FastAPI and React for the inference web interface
-=======
-- Gradio for web interface framework
->>>>>>> 170f0de (Initial project push)
 - The research community for deepfake detection advances
 
 ---
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> f5af3b8 (Update README.md)
-## 📄 License
+## ðŸ“„ License
 
 This project is licensed under the **MIT License**.
 
 ---
 
-<<<<<<< HEAD
-=======
->>>>>>> 170f0de (Initial project push)
-=======
->>>>>>> f5af3b8 (Update README.md)
-⭐ **Star this repository if you found it helpful!**
+â­ **Star this repository if you found it helpful!**
