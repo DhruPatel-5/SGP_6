@@ -62,7 +62,7 @@ ehthumbs.db
 Thumbs.db
 
 # Model files (uncomment if models are too large)
-# *.pt
+ *.pt
 # *.pth
 # models/
 
